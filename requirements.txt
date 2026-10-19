@@ -1,0 +1,5 @@
+python-telegram-bot==21.6
+Pillow==13.0.0; python_version >= "3.11"
+Pillow==12.3.0; python_version < "3.11"
+img2pdf==0.5.1
+pillow-heif==1.8.1
